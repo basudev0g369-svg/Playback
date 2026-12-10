@@ -4,7 +4,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21" apply false
 }
 
-stonecutter active "26.3"
+stonecutter active "26.2"
 
 stonecutter parameters {
     replacements {
