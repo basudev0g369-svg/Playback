@@ -20,6 +20,7 @@ jobs:
       - name: Build 26.2
         run: |
           chmod +x gradlew
+          ./gradlew "Set active project to 26.2"
           ./gradlew :26.2:build
 
       - uses: actions/upload-artifact@v4
